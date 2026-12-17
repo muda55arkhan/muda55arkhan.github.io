@@ -1,0 +1,11 @@
+{
+  "min_version": "1.0.0",
+  "latest_version": "1.0.0",
+  "min_build_code": 1,
+  "latest_build_code": 1,
+  "force_update": false,
+  "title": "Update Required",
+  "message": "A new version is available. Please update to continue using the app.",
+  "store_url_android": "https://play.google.com/store/apps/details?id=YOUR_PACKAGE_NAME",
+  "store_url_ios": "https://apps.apple.com/app/idYOUR_APP_ID"
+}
